@@ -1,0 +1,9002 @@
+[
+  {
+    "id": 101,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 102,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 103,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 104,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 105,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 106,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 107,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 108,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 109,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 110,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 111,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 112,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 113,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 114,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 115,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 116,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 117,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 118,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 119,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 120,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 121,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 122,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 123,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 124,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 125,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 126,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 127,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 128,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 129,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 130,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 131,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 132,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 133,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 134,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 135,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 136,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 137,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 138,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 139,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 140,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 141,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 142,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 143,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 144,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 145,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 146,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 147,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 148,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 149,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 150,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 151,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 152,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 153,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 154,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 155,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 156,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 157,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 158,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 159,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 160,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 161,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 162,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 163,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 164,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 165,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 166,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 167,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 168,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 169,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 170,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 171,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 172,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 173,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 174,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 175,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 176,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 177,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 178,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 179,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 180,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 181,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 182,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 183,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 184,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 185,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 186,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 187,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 188,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 189,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 190,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 191,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 192,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 193,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 194,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 195,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 196,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 197,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 198,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 199,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 200,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 201,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 202,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 203,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 204,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 205,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 206,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 207,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 208,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 209,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 210,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 211,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 212,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 213,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 214,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 215,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 216,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 217,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 218,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 219,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 220,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 221,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 222,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 223,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 224,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 225,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 226,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 227,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 228,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 229,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 230,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 231,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 232,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 233,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 234,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 235,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 236,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 237,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 238,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 239,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 240,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 241,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 242,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 243,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 244,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 245,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 246,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 247,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 248,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 249,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 250,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 251,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 252,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 253,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 254,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 255,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 256,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 257,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 258,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 259,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 260,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 261,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 262,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 263,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 264,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 265,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 266,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 267,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 268,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 269,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 270,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 271,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 272,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 273,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 274,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 275,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 276,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 277,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 278,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 279,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 280,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 281,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 282,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 283,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 284,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 285,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 286,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 287,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 288,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 289,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 290,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 291,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 292,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 293,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 294,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 295,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 296,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 297,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 298,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 299,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 300,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 301,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 302,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 303,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 304,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 305,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 306,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 307,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 308,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 309,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 310,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 311,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 312,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 313,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 314,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 315,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 316,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 317,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 318,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 319,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 320,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 321,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 322,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 323,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 324,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 325,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 326,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 327,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 328,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 329,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 330,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 331,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 332,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 333,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 334,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 335,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 336,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 337,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 338,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 339,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 340,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 341,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 342,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 343,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 344,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 345,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 346,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 347,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 348,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 349,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 350,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 351,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 352,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 353,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 354,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 355,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 356,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 357,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 358,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 359,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 360,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 361,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 362,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 363,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 364,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 365,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 366,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 367,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 368,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 369,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 370,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 371,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 372,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 373,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 374,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 375,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 376,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 377,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 378,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 379,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 380,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 381,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 382,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 383,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 384,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 385,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 386,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 387,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 388,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 389,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 390,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 391,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 392,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 393,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 394,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 395,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 396,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 397,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 398,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 399,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 400,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 401,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 402,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 403,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 404,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 405,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 406,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 407,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 408,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 409,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 410,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 411,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 412,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 413,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 414,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 415,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 416,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 417,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 418,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 419,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 420,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 421,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 422,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 423,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 424,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 425,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 426,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 427,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 428,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 429,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 430,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 431,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 432,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 433,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 434,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 435,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 436,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 437,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 438,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 439,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 440,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 441,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 442,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 443,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 444,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 445,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 446,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 447,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 448,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 449,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 450,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 451,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 452,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 453,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 454,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 455,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 456,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 457,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 458,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 459,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 460,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 461,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 462,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 463,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 464,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 465,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 466,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 467,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 468,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 469,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 470,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 471,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 472,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 473,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 474,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 475,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 476,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 477,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 478,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 479,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 480,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 481,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 482,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 483,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 484,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 485,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 486,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 487,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 488,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 489,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 490,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 491,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 492,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 493,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 494,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 495,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 496,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 497,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 498,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 499,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 500,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 501,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 502,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 503,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 504,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 505,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 506,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 507,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 508,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 509,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 510,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 511,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 512,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 513,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 514,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 515,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 516,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 517,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 518,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 519,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 520,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 521,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 522,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 523,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 524,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 525,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 526,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 527,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 528,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 529,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 530,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 531,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 532,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 533,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 534,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 535,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 536,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 537,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 538,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 539,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 540,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 541,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 542,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 543,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 544,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 545,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 546,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 547,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 548,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 549,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 550,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 551,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 552,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 553,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 554,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 555,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 556,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 557,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 558,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 559,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 560,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 561,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 562,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 563,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 564,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 565,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 566,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 567,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 568,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 569,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 570,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 571,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 572,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 573,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 574,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 575,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 576,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 577,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 578,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 579,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 580,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 581,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 582,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 583,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 584,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 585,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 586,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 587,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 588,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 589,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 590,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 591,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 592,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 593,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 594,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 595,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 596,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 597,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 598,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 599,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 600,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 601,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 602,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 603,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 604,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 605,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 606,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 607,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 608,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 609,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 610,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 611,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 612,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 613,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 614,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 615,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 616,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 617,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 618,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 619,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 620,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 621,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 622,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 623,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 624,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 625,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 626,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 627,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 628,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 629,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 630,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 631,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 632,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 633,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 634,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 635,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 636,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 637,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 638,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 639,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 640,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 641,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 642,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 643,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 644,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 645,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 646,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 647,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 648,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 649,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 650,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 651,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 652,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 653,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 654,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 655,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 656,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 657,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 658,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 659,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 660,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 661,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 662,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 663,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 664,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 665,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 666,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 667,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 668,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 669,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 670,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 671,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 672,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 673,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 674,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 675,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 676,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 677,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 678,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 679,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 680,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 681,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 682,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 683,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 684,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 685,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 686,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 687,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 688,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 689,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 690,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 691,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 692,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 693,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 694,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 695,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 696,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 697,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 698,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 699,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 700,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 701,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 702,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 703,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 704,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 705,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 706,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 707,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 708,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 709,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 710,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 711,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 712,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 713,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 714,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 715,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 716,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 717,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 718,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 719,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 720,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 721,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 722,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 723,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 724,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 725,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 726,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 727,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 728,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 729,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 730,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 731,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 732,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 733,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 734,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 735,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 736,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 737,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 738,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 739,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 740,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 741,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 742,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 743,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 744,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 745,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 746,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 747,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 748,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 749,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 750,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 751,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 752,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 753,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 754,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 755,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 756,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 757,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 758,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 759,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 760,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 761,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 762,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 763,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 764,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 765,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 766,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 767,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 768,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 769,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 770,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 771,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 772,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 773,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 774,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 775,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 776,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 777,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 778,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 779,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 780,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 781,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 782,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 783,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 784,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 785,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 786,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 787,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 788,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 789,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 790,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 791,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 792,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 793,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 794,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 795,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 796,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 797,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 798,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 799,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 800,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 801,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 802,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 803,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 804,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 805,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 806,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 807,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 808,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 809,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 810,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 811,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 812,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 813,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 814,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 815,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 816,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 817,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 818,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 819,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 820,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 821,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 822,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 823,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 824,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 825,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 826,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 827,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 828,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 829,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 830,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 831,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 832,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 833,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 834,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 835,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 836,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 837,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 838,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 839,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 840,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 841,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 842,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 843,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 844,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 845,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 846,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 847,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 848,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 849,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 850,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 851,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 852,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 853,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 854,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 855,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 856,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 857,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 858,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 859,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 860,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 861,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 862,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 863,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 864,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 865,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 866,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 867,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 868,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 869,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 870,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 871,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 872,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 873,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 874,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 875,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 876,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 877,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 878,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 879,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 880,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 881,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 882,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 883,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 884,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 885,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 886,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 887,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 888,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 889,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 890,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 891,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 892,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 893,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 894,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 895,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 896,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 897,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 898,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 899,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 900,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 901,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 902,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 903,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 904,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 905,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 906,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 907,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 908,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 909,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 910,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 911,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 912,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 913,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 914,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 915,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 916,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 917,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 918,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 919,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 920,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 921,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 922,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 923,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 924,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 925,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 926,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 927,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 928,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 929,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 930,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 931,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 932,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 933,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 934,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 935,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 936,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 937,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 938,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 939,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 940,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 941,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 942,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 943,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 944,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 945,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 946,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 947,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 948,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 949,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 950,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 951,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 952,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 953,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 954,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 955,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 956,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 957,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 958,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 959,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 960,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 961,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 962,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 963,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 964,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 965,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 966,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 967,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 968,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 969,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 970,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 971,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 972,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 973,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 974,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 975,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 976,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 977,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 978,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 979,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 980,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 981,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 982,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 983,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 984,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 985,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 986,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 987,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 988,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 989,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 990,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 991,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 992,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 993,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 994,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 995,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 996,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 997,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 998,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 999,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1000,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1001,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1002,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1003,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1004,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1005,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1006,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1007,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1008,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1009,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1010,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1011,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1012,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1013,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1014,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1015,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1016,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1017,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1018,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1019,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1020,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1021,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1022,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1023,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1024,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1025,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1026,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1027,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1028,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1029,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1030,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1031,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1032,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1033,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1034,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1035,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1036,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1037,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1038,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1039,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1040,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1041,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1042,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1043,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1044,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1045,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1046,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1047,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1048,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1049,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1050,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1051,
+    "employeeId": "EMP001",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1052,
+    "employeeId": "EMP002",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1053,
+    "employeeId": "EMP003",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1054,
+    "employeeId": "EMP004",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1055,
+    "employeeId": "EMP005",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1056,
+    "employeeId": "EMP006",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1057,
+    "employeeId": "EMP007",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1058,
+    "employeeId": "EMP008",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1059,
+    "employeeId": "EMP009",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1060,
+    "employeeId": "EMP010",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1061,
+    "employeeId": "EMP011",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1062,
+    "employeeId": "EMP012",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1063,
+    "employeeId": "EMP013",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1064,
+    "employeeId": "EMP014",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1065,
+    "employeeId": "EMP015",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1066,
+    "employeeId": "EMP016",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1067,
+    "employeeId": "EMP017",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1068,
+    "employeeId": "EMP018",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1069,
+    "employeeId": "EMP019",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1070,
+    "employeeId": "EMP020",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1071,
+    "employeeId": "EMP021",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1072,
+    "employeeId": "EMP022",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1073,
+    "employeeId": "EMP023",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1074,
+    "employeeId": "EMP024",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1075,
+    "employeeId": "EMP025",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1076,
+    "employeeId": "EMP026",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1077,
+    "employeeId": "EMP027",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1078,
+    "employeeId": "EMP028",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1079,
+    "employeeId": "EMP029",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1080,
+    "employeeId": "EMP030",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1081,
+    "employeeId": "EMP031",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1082,
+    "employeeId": "EMP032",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1083,
+    "employeeId": "EMP033",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1084,
+    "employeeId": "EMP034",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1085,
+    "employeeId": "EMP035",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1086,
+    "employeeId": "EMP036",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1087,
+    "employeeId": "EMP037",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Absent",
+    "leaveType": null
+  },
+  {
+    "id": 1088,
+    "employeeId": "EMP038",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1089,
+    "employeeId": "EMP039",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1090,
+    "employeeId": "EMP040",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1091,
+    "employeeId": "EMP041",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1092,
+    "employeeId": "EMP042",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Leave",
+    "leaveType": "Sick"
+  },
+  {
+    "id": 1093,
+    "employeeId": "EMP043",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1094,
+    "employeeId": "EMP044",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1095,
+    "employeeId": "EMP045",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1096,
+    "employeeId": "EMP046",
+    "name": "Bob Jones",
+    "department": "Sales",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1097,
+    "employeeId": "EMP047",
+    "name": "Charlie Brown",
+    "department": "HR",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1098,
+    "employeeId": "EMP048",
+    "name": "Daisy Miller",
+    "department": "Marketing",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1099,
+    "employeeId": "EMP049",
+    "name": "Ethan Hunt",
+    "department": "Product",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  },
+  {
+    "id": 1100,
+    "employeeId": "EMP050",
+    "name": "Alice Smith",
+    "department": "Engineering",
+    "date": "2026-03-22",
+    "status": "Present",
+    "leaveType": null
+  }
+]
