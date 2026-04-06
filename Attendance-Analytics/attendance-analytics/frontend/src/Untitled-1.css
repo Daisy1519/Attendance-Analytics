@@ -1,0 +1,45 @@
+:root {
+  --color-background-primary: #F8F9FA;
+  --color-surface-card: #FFFFFF;
+  --color-text-primary: #212529;
+  --color-text-secondary: #6C757D;
+  --color-border-light: #E9ECEF;
+  --color-accent-primary: #007BFF;
+  --color-accent-secondary: #17A2B8;
+  --color-status-success: #28A745;
+  --color-status-warning: #FFC107;
+  --color-status-error: #DC3545;
+}
+.dashboard-container {
+  background-color: var(--color-background-primary);
+}
+.card {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-light);
+}
+.primary-button {
+  background-color: var(--color-accent-primary);
+  color: var(--color-surface-card); /* White text on colored button */
+}
+.dashboard-container {
+  background-color: var(--color-background-primary);
+}
+.card {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-light);
+}
+.primary-button {
+  background-color: var(--color-accent-primary);
+  color: var(--color-surface-card); /* White text on colored button */
+}
+.dashboard-container {
+  background-color: var(--color-background-primary);
+}
+.card {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-light);
+}
+.primary-button {
+  background-color: var(--color-accent-primary);
+  color: var(--color-surface-card); /* White text on colored button */
+}

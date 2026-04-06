@@ -1,0 +1,7 @@
+id,employeeId,name,department,date,status,leaveType,reason,appliedBy
+1700000000001,EMP001,Alice Smith,Engineering,2023-11-20,Pending,Annual,Family vacation,Alice Smith
+1700000000002,EMP002,Bob Jones,HR,2023-11-21,Approved,Sick,Doctor appointment,Bob Jones
+1700000000003,EMP003,Charlie Brown,Sales,2023-11-22,Rejected,Unpaid,Personal matters,Charlie Brown
+1700000000004,EMP004,David Wilson,Engineering,2023-11-25,Pending,Annual,Attending a wedding,David Wilson
+1700000000005,EMP005,Eve Davis,Marketing,2023-12-01,Approved,Sick,Severe cold,Eve Davis
+1700000000006,EMP006,Frank Thomas,IT Support,2023-12-05,Pending,Casual,Home maintenance,Frank Thomas
